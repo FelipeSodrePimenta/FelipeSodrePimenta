@@ -9,10 +9,10 @@ Atuo como professor e pesquisador, com interesse em Física da Matéria Condensa
 
 ## Sobre mim | About Me
 
-- 🎓 Licenciado em Física pela UFMA.
-- 🔬 Mestrando em Física pela Universidade Federal do Maranhão.
-- 💻 Interesse em modelagem computacional e ciência de materiais.
-- 🤖 Experiência com robótica educacional e tecnologias aplicadas ao ensino.
+-  Licenciado em Física pela UFMA.
+-  Mestrando em Física pela Universidade Federal do Maranhão.
+-  Interesse em modelagem computacional e ciência de materiais.
+-  Experiência com robótica educacional e tecnologias aplicadas ao ensino.
 
 ## Áreas de Pesquisa | Research Interests
 
